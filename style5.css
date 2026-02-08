@@ -1,0 +1,35 @@
+body {
+  margin: 20px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.avatar {
+  width: 150px;
+  height: 150px;
+}
+
+.card {
+  width: 400px;
+  margin: 0 auto; /* reduce margin-left: auto and margin-right: auto */
+  padding: 20px;
+  background-color: lightblue;
+  color: #2b2838;
+  border-bottom: 6px solid rgb(248, 164, 248);
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+
+/* margin-left: 10px;
+  margin-right: 20px;
+  margin-top: 30px;
+  margin-bottom: 40px; can be minimized in to
+  margin: 30px 20px 40px 10px;
+
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 30px;
+  margin-bottom: 30px; can be reduced in to
+  margin: 30px auto;
+  */
+
